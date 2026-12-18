@@ -1,5 +1,5 @@
 // The file prints the score and grade it belongs, if the guest passed the exam or no.
-const score = 40
+const score = 61
 let grade
 let message
 
